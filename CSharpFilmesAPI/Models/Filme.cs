@@ -4,6 +4,8 @@ namespace CSharpFilmesAPI.Models
 {
     public class Filme
     {
+        public int Id { get; set; }
+
         // DataNotation = Valida entrada dos dados
         [Required(ErrorMessage = "O titulo do filme é obrigatório")]
         public string Titulo { get; set; }
